@@ -1,0 +1,25 @@
+.font-test{
+ font-size: x-large;
+ font-family: serif;
+ line-height: 2;
+
+ font: 100%/2 serif;
+ text-shadow: #ff0000 1px 1px;
+}
+header{
+  background-color: aqua;
+}
+
+.span-red{
+  color: red;
+}
+.span-red{
+  color: rgb(255, 0,0);
+}
+.span-red{
+  color: rgba(255, 0, 0, 0);
+}
+.span-red{
+  color: #ff0000;
+}
+

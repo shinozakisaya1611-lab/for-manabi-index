@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="./sample.css" rel="stylesheet">
+</head>
+<body>
+<main>
+    <div>
+        <p>メインコンテンツ</p>
+        <a href="https://example.com">リンク付きの文章</a>
+    </div>
+</main>
+ <form >
+    <table>
+        <tbody>
+            <tr>
+                <th>名前<span class="span-red">*</span></th>
+                <td><input type="text" name="氏名" placeholder="例）田中太郎"></td>
+            </tr>
+            <tr>
+                <th>年齢</th>
+                <td>
+                    <select name="年齢">
+                        <option value="">年代を入力してください</option>
+                        <option value="0">～9 </option>
+                         <option value="">10～19</option>
+                        <option value="">20～29</option>
+                        <option value="">30～39</option>
+                        <option value="">40～49</option>
+                        <option value="">50～59</option>
+                        <option value="">60～69</option>
+                        <option value="">70～79</option>
+                        <option value="">80～89</option>
+                        <option value="">90～99</option>
+                    </select>
+                </td>
+            </tr>
+            <tr> 
+                <th>メールアドレス<span class="span-red">*</span></th>
+                <td><input type="text" name="メールアドレス" placeholder="半角英数"></td></tr>
+            <tr>
+                <th>お問い合わせ内容詳細</th>
+                <td><textarea name="お問い合わせ内容" rows="6"></textarea></td>
+            </tr>
+        </tbody>
+    </table>
+    <button>内容を確認</button>
+ </form>
+</body>
+</html>
